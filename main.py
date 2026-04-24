@@ -12,3 +12,5 @@ def getName():
 
 name = getName()
 sayHello(name)
+
+print(name)
