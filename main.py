@@ -14,3 +14,6 @@ name = getName()
 sayHello(name)
 
 print(name)
+
+def summa(num1, num2):
+    return num1 + num2
